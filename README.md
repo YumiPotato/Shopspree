@@ -1,6 +1,6 @@
-# ShopSpree (July 2025 - October 2025)
+# Shopspree (July 2025 - October 2025)
 
-ShopSpree is a PHP and MySQL web application for an online shopping platform. It allows users to register, log in, browse products by category, add products to their shopping cart, place orders, submit feedback, and manage their accounts. The system also provides an administrator interface for managing products, categories, customer orders, and users.
+Shopspree is a PHP and MySQL web application for an online shopping platform. It allows users to register, log in, browse products by category, add products to their shopping cart, place orders, submit feedback, and manage their accounts. The system also provides an administrator interface for managing products, categories, customer orders, and users.
 
 ## Project Structure
 
@@ -53,13 +53,13 @@ ShopSpree is a PHP and MySQL web application for an online shopping platform. It
 
 ## Database
 
-The project connects to a MySQL database named **ShopSpreeDB** using:
+The project connects to a MySQL database named **ShopspreeDB** using:
 
 ```php
 $host = 'localhost';
 $username = 'root';
 $password = '';
-$database = 'ShopSpreeDB';
+$database = 'ShopspreeDB';
 ```
 
 The database connection is defined in **php/DatabaseConnection.php**.
@@ -76,8 +76,8 @@ The project uses the following database tables:
 ## How To Run
 
 1. Start Apache and MySQL in XAMPP.
-2. Create a MySQL database named **ShopSpreeDB**.
-3. Import the provided SQL database file into **ShopSpreeDB**.
+2. Create a MySQL database named **ShopspreeDB**.
+3. Import the provided SQL database file into **ShopspreeDB**.
 4. Place the project folder inside the **htdocs** directory.
 5. Visit the project folder in your browser.
 6. **index.php** will redirect to the login page.
@@ -85,5 +85,5 @@ The project uses the following database tables:
 Example local URL:
 
 ```
-http://localhost/ShopSpree/
+http://localhost/Shopspree/
 ```
