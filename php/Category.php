@@ -41,12 +41,12 @@
                       // decode category photo(s) safely
                       $photos = get_product_photos($cat['Photo']); 
                       // just take the first photo (src) for display
-                      $photoSrc = $photos[0]['src'] ?? 'assets/no_image.jpg'; 
+                      $photoSrc = $photos[0]['src'] ?? asset_path('assets/no_image.jpg'); 
                     ?>
                     
                     <div class="d-block d-sm-flex align-items-center py-4 border-bottom">
                       <a class="d-block mb-3 mb-sm-0 me-sm-4 ms-sm-0 mx-auto" 
-                         href="marketplace-single.php?cat=<?= $cat['CategoryID'] ?>" 
+                         href="ProductPage.php?category=<?= $cat['CategoryID'] ?>" 
                          style="width: 12.5rem;">
                         <img class="rounded-3" 
                              src="<?= $photoSrc ?>" 
@@ -55,7 +55,7 @@
                       
                       <div class="text-center text-sm-start">
                         <h3 class="h6 product-title mb-2">
-                          <a href="marketplace-single.php?cat=<?= $cat['CategoryID'] ?>">
+                          <a href="ProductPage.php?category=<?= $cat['CategoryID'] ?>">
                             <?= htmlspecialchars($cat['Name']); ?>
                           </a>
                         </h3>

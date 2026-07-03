@@ -38,7 +38,7 @@
                       <div class="form-check">
                         <input class="form-check-input" type="checkbox" checked id="remember_me">
                         <label class="form-check-label" for="remember_me">Remember me</label>
-                      </div><a class="nav-link-inline fs-sm" href="account-password-recovery.html">Forgot password?</a>
+                      </div><a class="nav-link-inline fs-sm" href="SignInUpPage.php">Forgot password?</a>
                     </div>
                     <hr class="mt-4">
                     <div class="text-end pt-4">

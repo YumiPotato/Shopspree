@@ -40,7 +40,7 @@
                   foreach ($products as $key => $pro) {
                 ?>
                 
-                <div class="d-block d-sm-flex align-items-center py-4 border-bottom"><a class="d-block mb-3 mb-sm-0 me-sm-4 ms-sm-0 mx-auto" href="marketplace-single.html" style="width: 12.5rem;">
+                <div class="d-block d-sm-flex align-items-center py-4 border-bottom"><a class="d-block mb-3 mb-sm-0 me-sm-4 ms-sm-0 mx-auto" href="ProductPage.php" style="width: 12.5rem;">
                   <img class="rounded-3" src="<?= get_product_thumb($pro['Photos']) ?>" alt="Product"></a>
                   <div class="text-center text-sm-start">
                     <h3 class="h6 product-title mb-2"><a href=""> <?= $pro['Name'] ?> </a></h3>

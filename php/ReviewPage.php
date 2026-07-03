@@ -79,7 +79,7 @@
 	            <h2 class="h6 pt-1 pb-3 mb-3 border-bottom">Review your order</h2>
 	            <!-- Item-->
 	            <?php foreach ($cart_items as $item): 
-							    $photo = $item['Photos'][0]['thumb'] ?? 'img/default.jpg';
+							    $photo = asset_path($item['Photos'][0]['thumb'] ?? '../img/default.jpg');
 							?>
 							<div class="d-sm-flex justify-content-between my-4 pb-3 border-bottom">
 							    <div class="d-sm-flex text-center text-sm-start">

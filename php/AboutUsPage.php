@@ -18,7 +18,7 @@ require_once('Header.php');
       </p>
     </div>
     <div class="col-md-6 text-center">
-      <img src="img/team/team.png" class="rounded-3 shadow-lg img-fluid" alt="Our Team">
+      <img src="../img/team/team.png" class="rounded-3 shadow-lg img-fluid" alt="Our Team">
     </div>
   </div>
 
@@ -52,7 +52,7 @@ require_once('Header.php');
     <!-- Team Member 1 -->
     <div class="col-md-3 col-sm-6">
       <div class="card border-0 shadow-sm h-100 text-center">
-        <img src="img/team/xiao.jpg" class="card-img-top" alt="John Doe">
+        <img src="../img/team/xiao.jpg" class="card-img-top" alt="John Doe">
         <div class="card-body">
           <h5 class="card-title mb-1">Xiao</h5>
           <p class="text-muted mb-2">CEO & Founder</p>
@@ -64,7 +64,7 @@ require_once('Header.php');
     <!-- Team Member 2 -->
     <div class="col-md-3 col-sm-6">
       <div class="card border-0 shadow-sm h-100 text-center">
-        <img src="img/team/hutao.jpg" class="card-img-top" alt="Jane Smith">
+        <img src="../img/team/hutao.jpg" class="card-img-top" alt="Jane Smith">
         <div class="card-body">
           <h5 class="card-title mb-1">Hu Tao</h5>
           <p class="text-muted mb-2">Marketing Head</p>
@@ -76,7 +76,7 @@ require_once('Header.php');
     <!-- Team Member 3 -->
     <div class="col-md-3 col-sm-6">
       <div class="card border-0 shadow-sm h-100 text-center">
-        <img src="img/team/kazuha.jpg" class="card-img-top" alt="Michael Lee">
+        <img src="../img/team/kazuha.jpg" class="card-img-top" alt="Michael Lee">
         <div class="card-body">
           <h5 class="card-title mb-1">Kazuha</h5>
           <p class="text-muted mb-2">Lead Developer</p>
@@ -88,7 +88,7 @@ require_once('Header.php');
     <!-- Team Member 4 -->
     <div class="col-md-3 col-sm-6">
       <div class="card border-0 shadow-sm h-100 text-center">
-        <img src="img/team/wanderer.jpg" class="card-img-top" alt="Emily Davis">
+        <img src="../img/team/wanderer.jpg" class="card-img-top" alt="Emily Davis">
         <div class="card-body">
           <h5 class="card-title mb-1">Wanderer</h5>
           <p class="text-muted mb-2">Customer Support Manager</p>

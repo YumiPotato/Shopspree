@@ -7,7 +7,20 @@
 		session_start();
 	}
 
-	define('BASE_URL', 'http://localhost/209781_YUN%20AEINDARY%20OO_CP_GA_PROGRAM/HomePage.php');
+	define('BASE_URL', 'http://localhost/209781_YUN%20AEINDARY%20OO_CP_GA_PROGRAM/php/HomePage.php');
+
+	function asset_path($path) {
+		if ($path == null || $path === '') {
+			return $path;
+		}
+		if (preg_match('/^(https?:)?\/\//', $path) || strpos($path, '../') === 0 || strpos($path, '/') === 0) {
+			return $path;
+		}
+		if (preg_match('/^(img|uploads|assets|css|js|vendor|fonts)\//', $path)) {
+			return '../' . $path;
+		}
+		return $path;
+	}
 
 	function get_product($ProductID) {
 
@@ -28,8 +41,8 @@
 
 	function get_product_photos($json) {
 
-		$img['src'] = "assets/no_image.jpg";
-		$img['thumb'] = "assets/no_image.jpg";
+		$img['src'] = asset_path("assets/no_image.jpg");
+		$img['thumb'] = asset_path("assets/no_image.jpg");
 		$photos[] = $img;
 
 		if ($json == null) {
@@ -43,13 +56,21 @@
 		if (empty($objects)) {
 			return $photos;
 		}
+		foreach ($objects as &$object) {
+			if (isset($object['src'])) {
+				$object['src'] = asset_path($object['src']);
+			}
+			if (isset($object['thumb'])) {
+				$object['thumb'] = asset_path($object['thumb']);
+			}
+		}
 		return $objects;
 		
 	}
 
 	function get_product_thumb($json) {
 
-		$img = "assets/no_image.jpg";
+		$img = asset_path("assets/no_image.jpg");
 		if ($json == null) {
 			return $img;
 		}
@@ -63,7 +84,7 @@
 		if (!isset($objects[0]->thumb)) {
 			return $img;
 		}
-		return $objects[0]->thumb;
+		return asset_path($objects[0]->thumb);
 
 	}
 
@@ -192,17 +213,17 @@
 
 				$extension = pathinfo($file['name'], PATHINFO_EXTENSION);
 				$file_name = time() . "-" . rand(10000, 100000) . "." . $extension;
-				$destination = "uploads/" . $file_name;
-				$thumb_destination = "uploads/thumb_" . $file_name;
+				$destination = __DIR__ . "/../uploads/" . $file_name;
+				$thumb_destination = __DIR__ . "/../uploads/thumb_" . $file_name;
 				
 				$resource = move_uploaded_file($file['tmp_name'], $destination);
 				if (!$resource) {
 					continue;
 				}
 
-				$thumb_destination = create_thumb($destination, $thumb_destination);
-				$img['src'] = $destination;
-				$img ['thumb'] = $thumb_destination;
+				$img['src'] = "../uploads/" . $file_name;
+				$created_thumb = create_thumb($destination, $thumb_destination);
+				$img ['thumb'] = $created_thumb === $thumb_destination ? "../uploads/thumb_" . $file_name : $img['src'];
 				$upload_images[] = $img;
 			}
 		}
